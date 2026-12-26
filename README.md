@@ -28,7 +28,18 @@ The controller includes several types of input:
 - **Capacitive touch keys:** Seven touch-sensitive inputs for triggering MIDI actions.
 - **Bourns slide potentiometers:** Two sliders for controlling continuous MIDI parameters.
 - **Rotary encoder:** A rotational control for navigating values or adjusting parameters.
+## Bill of Materials (BOM)
 
+| Designator | Value | Footprint | Qty |
+|:-----------|:------|:----------|----:|
+| A1 | Raspberry Pi Pico | `RaspberryPi_Pico_Common` | 1 |
+| C1, C2 | 100 nF | `CP_Radial_D5.0mm_P2.00mm` | 2 |
+| D1, D2 | SK6812MINI-E | `LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount` | 2 |
+| J1 | Conn_01x07_Pin | `Untitled` | 1 |
+| R1 | 330 Ω | `R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` | 1 |
+| RV1, RV2 | R_Potentiometer_MountingPin | `Potentiometer_Bourns_PTA1543_Single_Slide` | 2 |
+| SW1, SW2, SW3 | SW_Push | `SW_Cherry_MX_1.00u_PCB` | 3 |
+| SW4 | RotaryEncoder_Switch_MP | `RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm` | 1 |
 ## Code
 
 The firmware runs on the Raspberry Pi Pico and reads the connected controls to handle their inputs and MIDI functionality. The aim is to use the controller as a physical interface for music software, with the different controls offering flexible ways to trigger notes and adjust parameters.
